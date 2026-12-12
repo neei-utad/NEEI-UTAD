@@ -10,6 +10,7 @@ import {
   InstagramNote,
   PageCanvas,
   PageHeader,
+  PRIMARY_BUTTON_CLASS,
   SectionHead,
   Tabs,
   TagFilter,
@@ -101,6 +102,18 @@ function MerchPage() {
               <//>
             `
           : emptyState}
+        ${!isArchive &&
+        html`
+          <div className="hub-merch-cta">
+            <button
+              type="button"
+              className=${PRIMARY_BUTTON_CLASS}
+              onClick=${() => window.alert("Encomendas brevemente")}
+            >
+              Encomendar <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        `}
       </section>
     <//>
   `;

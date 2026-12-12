@@ -9,9 +9,13 @@ const posterThumb = (folder, file) => `./assets/images/eventos/thumbs/${folder}/
 
 export const MERCH_ITEMS = [
   // 2026/27
-  { id: "26-placeholder-1", year: "2026/27", tag: "T-shirts", title: "", image: "./assets/images/merch/2026_2027/neei_merch_brevemente.webp", available: true, placeholder: true },
-  { id: "26-placeholder-2", year: "2026/27", tag: "Hoodies", title: "", image: "./assets/images/merch/2026_2027/neei_merch_brevemente.webp", available: true, placeholder: true },
-  { id: "26-placeholder-3", year: "2026/27", tag: "Casacos", title: "", image: "./assets/images/merch/2026_2027/neei_merch_brevemente.webp", available: true, placeholder: true },
+  { id: "26-tshirt-ei", year: "2026/27", tag: "T-shirts", title: "T-shirt EI", price: "10€", image: merchThumb("2026-2027", "Tshirt-EI"), available: true },
+  { id: "26-sweat-basica", year: "2026/27", tag: "Hoodies", title: "Sweat Básica", price: "25€", image: merchThumb("2026-2027", "Sweat-Basica"), available: true },
+  { id: "26-sweat-np-azul", year: "2026/27", tag: "Hoodies", title: "Sweat NP Azul", price: "23€", image: merchThumb("2026-2027", "Sweat-NP-Azul"), available: true },
+  { id: "26-sweat-np-rosa", year: "2026/27", tag: "Hoodies", title: "Sweat NP Rosa", price: "23€", image: merchThumb("2026-2027", "Sweat-NP-Rosa"), available: true },
+  { id: "26-sweat-cinza", year: "2026/27", tag: "Hoodies", title: "Sweat Cinza", price: "23€", image: merchThumb("2026-2027", "Sweat-Cinza"), available: true },
+  { id: "26-casaco-code", year: "2026/27", tag: "Casacos", title: "Casaco Code", price: "29€", image: merchThumb("2026-2027", "Casaco-Code"), available: true },
+  { id: "26-parka", year: "2026/27", tag: "Casacos", title: "Parka", price: "35€", image: merchThumb("2026-2027", "Parka"), available: true },
 
   // 2025/26
   { id: "25-hoodie-classica", year: "2025/26", tag: "Hoodies", title: "Hoodie Clássica", image: merchThumb("2025-2026", "HoodieClassico-frente"), backImage: merchThumb("2025-2026", "HoodieClassico-tras") },
