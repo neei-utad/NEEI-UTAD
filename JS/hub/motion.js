@@ -1,8 +1,8 @@
 import { useCallback, useRef } from "./react.js";
 
-const { motion, AnimatePresence, useMotionValue, useSpring, useTransform } = window.Motion;
+const { motion, AnimatePresence, MotionConfig, useMotionValue, useSpring, useTransform } = window.Motion;
 
-export { motion, AnimatePresence };
+export { motion, AnimatePresence, MotionConfig };
 
 const SPRING = { stiffness: 260, damping: 26, mass: 0.6 };
 
