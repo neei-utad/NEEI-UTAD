@@ -432,6 +432,29 @@ body {
   transform: translateY(0) scale(0.97);
 }
 
+/* main#hub-app vira contexto de stacking por causa da animation page-in
+   (motion.css, fill both); sem z-index o footer, que vem depois no DOM,
+   pinta por cima do CTA fixo */
+#hub-app {
+  position: relative;
+  z-index: 1;
+}
+
+/* CTA sempre à mão, sem mexer na listagem */
+.hub-merch-cta {
+  position: fixed;
+  right: 1.5rem;
+  bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+}
+
+@media (max-width: 560px) {
+  .hub-merch-cta {
+    right: 1rem;
+    bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 .hub-empty {
   display: flex;
   flex-direction: column;
