@@ -8,10 +8,20 @@ const merchThumb = (folder, file) => `./assets/images/merch/thumbs/${folder}/${f
 const posterThumb = (folder, file) => `./assets/images/eventos/thumbs/${folder}/${file}.webp`;
 
 export const MERCH_ITEMS = [
-  // 2026/27
-  { id: "26-placeholder-1", year: "2026/27", tag: "T-shirts", title: "", image: "./assets/images/merch/2026_2027/neei_merch_brevemente.webp", available: true, placeholder: true },
-  { id: "26-placeholder-2", year: "2026/27", tag: "Hoodies", title: "", image: "./assets/images/merch/2026_2027/neei_merch_brevemente.webp", available: true, placeholder: true },
-  { id: "26-placeholder-3", year: "2026/27", tag: "Casacos", title: "", image: "./assets/images/merch/2026_2027/neei_merch_brevemente.webp", available: true, placeholder: true },
+  // 2026/27 (NP = No Problem)
+  { id: "26-tshirt-ei", year: "2026/27", tag: "T-shirts", title: "T-shirt EI", price: "10€", image: merchThumb("2026-2027", "T-shirt/Poster futurista de T-shirt preta EI"), available: true },
+  { id: "26-sweat-basica", year: "2026/27", tag: "Hoodies", title: "Sweat Básica", price: "25€", image: merchThumb("2026-2027", "sweats/normal/Hoodies Neel com Engenharia Informática"), available: true },
+  { id: "26-sweat-np-rosa", year: "2026/27", tag: "Hoodies", title: "Sweat No Problem Rosa", price: "23€", image: merchThumb("2026-2027", "sweats/np/sweat_np_rosa_corrigida"), available: true },
+  { id: "26-sweat-cinza", year: "2026/27", tag: "Hoodies", title: "Sweat Cinza", price: "23€", image: merchThumb("2026-2027", "sweats/cinza/SweatCinzaPost_corescorrigidas"), available: true },
+  { id: "26-casaco-code", year: "2026/27", tag: "Casacos", title: "Casaco Code", price: "29€", image: merchThumb("2026-2027", "casaco/casacocode_post"), available: true },
+  { id: "26-parka", year: "2026/27", tag: "Casacos", title: "Parka", price: "35€", image: merchThumb("2026-2027", "parka/Poster_Parka"), available: true },
+  { id: "26-caneca-ei", year: "2026/27", tag: "Acessórios", title: "Caneca EI", price: "4€", image: merchThumb("2026-2027", "canecas/canecas/ei/caneca_ei_POST"), available: true },
+  { id: "26-caneca", year: "2026/27", tag: "Acessórios", title: "Caneca", price: "4€", image: merchThumb("2026-2027", "canecas/canecas/hoe/caneca_hoe"), available: true },
+  { id: "26-copo", year: "2026/27", tag: "Acessórios", title: "Copo", price: "2€", image: merchThumb("2026-2027", "copo/Cartaz tecnológico com copos translúcidos"), available: true },
+  { id: "26-isqueiro-np", year: "2026/27", tag: "Acessórios", title: "Isqueiro No Problem", price: "2,5€", image: merchThumb("2026-2027", "isqueiros/np/isqueironp_post_carinhaembaixo"), available: true },
+  { id: "26-isqueiro", year: "2026/27", tag: "Acessórios", title: "Isqueiro", price: "2,5€", image: merchThumb("2026-2027", "isqueiros/hoe/Isqueiro Engenharia Informática 2,5€"), available: true },
+  { id: "26-tapete", year: "2026/27", tag: "Acessórios", title: "Tapete de Rato", price: "3€", image: merchThumb("2026-2027", "tapete/tapete_post_melhorado"), available: true },
+  { id: "26-emblema", year: "2026/27", tag: "Acessórios", title: "Emblema", price: "3€", image: merchThumb("2026-2027", "emblema/Emblema EI Bordado"), available: true },
 
   // 2025/26
   { id: "25-hoodie-classica", year: "2025/26", tag: "Hoodies", title: "Hoodie Clássica", image: merchThumb("2025-2026", "HoodieClassico-frente"), backImage: merchThumb("2025-2026", "HoodieClassico-tras") },

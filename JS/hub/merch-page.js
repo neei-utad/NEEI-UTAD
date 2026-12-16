@@ -1,5 +1,7 @@
 import { html, mount, useState } from "./react.js";
 import { useHashTab } from "./hooks.js";
+import { Lightbox } from "./lightbox.js";
+import { AnimatePresence } from "./motion.js";
 import { MERCH_ITEMS } from "./data/merch.js";
 import { ALL_TAGS, archiveYears, CURRENT_YEAR, filterByTag, latestFilledYear, toFullYear } from "./lib/archive.js";
 import {
@@ -10,6 +12,7 @@ import {
   InstagramNote,
   PageCanvas,
   PageHeader,
+  PRIMARY_BUTTON_CLASS,
   SectionHead,
   Tabs,
   TagFilter,
@@ -17,6 +20,7 @@ import {
 } from "./components.js";
 
 const TAGS = ["T-shirts", "Hoodies", "Casacos", "Acessórios", "Kits"];
+const ORDER_FORM_URL = "https://forms.gle/nFBugJa9wMMuVDAM6";
 const TAB_COLLECTION = "colecao";
 const TAB_ARCHIVE = "anteriores";
 
@@ -30,7 +34,7 @@ const TABS = [
   { id: TAB_ARCHIVE, label: "Edições anteriores", count: pastItems.length },
 ];
 
-function MerchCard({ item, index }) {
+function MerchCard({ item, index, onOpen }) {
   return html`
     <${Card}
       square
@@ -42,6 +46,7 @@ function MerchCard({ item, index }) {
       meta=${item.year}
       badge=${item.price || item.tag}
       glow=${item.placeholder}
+      onOpen=${() => onOpen(item)}
     />
   `;
 }
@@ -50,6 +55,7 @@ function MerchPage() {
   const [tab, setTab] = useHashTab(TAB_COLLECTION, TAB_ARCHIVE);
   const [tag, setTag] = useState(ALL_TAGS);
   const [year, setYear] = useState(defaultYear);
+  const [opened, setOpened] = useState(null);
 
   const isArchive = tab === TAB_ARCHIVE;
   const scope = isArchive ? pastItems.filter((item) => item.year === year) : collection;
@@ -97,11 +103,23 @@ function MerchPage() {
         ${visible.length
           ? html`
               <${CardGrid} key=${`${tab}-${activeTag}-${year}`}>
-                ${visible.map((item, i) => html`<${MerchCard} key=${item.id} item=${item} index=${i} />`)}
+                ${visible.map((item, i) => html`<${MerchCard} key=${item.id} item=${item} index=${i} onOpen=${setOpened} />`)}
               <//>
             `
           : emptyState}
+        ${!isArchive &&
+        html`
+          <div className="hub-merch-cta">
+            <a className=${PRIMARY_BUTTON_CLASS} href=${ORDER_FORM_URL} target="_blank" rel="noopener noreferrer">
+              Encomendar <i className="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        `}
       </section>
+
+      <${AnimatePresence}>
+        ${opened && html`<${Lightbox} key=${opened.id} item=${opened} onClose=${() => setOpened(null)} />`}
+      <//>
     <//>
   `;
 }
