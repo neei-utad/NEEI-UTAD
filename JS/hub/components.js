@@ -184,8 +184,10 @@ export function SafeImage({ src, alt, className, ...rest }) {
 
 export const pad2 = (n) => String(n + 1).padStart(2, "0");
 
-export function Card({ index = 0, title, description, image, backImage, alt, meta, badge, dateTime, square = false, glow = false }) {
+export function Card({ index = 0, title, description, image, backImage, alt, meta, badge, dateTime, square = false, glow = false, onOpen }) {
   const tilt = useTilt();
+  const Media = onOpen ? "button" : "div";
+  const mediaProps = onOpen ? { type: "button", onClick: onOpen, "aria-haspopup": "dialog", "aria-label": `Ampliar ${title}` } : {};
 
   return html`
     <${motion.article}
@@ -196,7 +198,7 @@ export function Card({ index = 0, title, description, image, backImage, alt, met
       ...${tilt.handlers}
       className=${cx("hub-card group", glow && "hub-card--glow")}
     >
-      <div className=${cx("hub-card-media", square ? "aspect-square" : "aspect-[4/5]")}>
+      <${Media} className=${cx("hub-card-media", square ? "aspect-square" : "aspect-[4/5]")} ...${mediaProps}>
         <${SafeImage}
           src=${image}
           alt=${alt || title}
@@ -218,7 +220,7 @@ export function Card({ index = 0, title, description, image, backImage, alt, met
             className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-500 group-hover:opacity-100"
           />
         `}
-      </div>
+      <//>
       <div className="hub-card-body">
         <div className="hub-card-meta">
           <span>
