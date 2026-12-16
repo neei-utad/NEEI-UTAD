@@ -1,6 +1,6 @@
-import { html, useEffect, useRef, useState } from "./react.js";
-import { motion, MotionConfig, useTilt } from "./motion.js";
-import { Badge, SafeImage } from "./components.js";
+import { html, useEffect, useRef, useState } from "./react.js?v=2026.12.1";
+import { motion, MotionConfig, useTilt } from "./motion.js?v=2026.12.1";
+import { Badge, SafeImage } from "./components.js?v=2026.12.1";
 
 const SPRING = { type: "spring", stiffness: 210, damping: 24 };
 

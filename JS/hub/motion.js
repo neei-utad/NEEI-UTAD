@@ -1,4 +1,4 @@
-import { useCallback, useRef } from "./react.js";
+import { useCallback, useRef } from "./react.js?v=2026.12.1";
 
 const { motion, AnimatePresence, MotionConfig, useMotionValue, useSpring, useTransform } = window.Motion;
 

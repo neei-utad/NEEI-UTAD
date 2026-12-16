@@ -1,9 +1,9 @@
-import { html, mount, useState } from "./react.js";
-import { useHashTab } from "./hooks.js";
-import { Lightbox } from "./lightbox.js";
-import { AnimatePresence } from "./motion.js";
-import { MERCH_ITEMS } from "./data/merch.js";
-import { ALL_TAGS, archiveYears, CURRENT_YEAR, filterByTag, latestFilledYear, toFullYear } from "./lib/archive.js";
+import { html, mount, useState } from "./react.js?v=2026.12.1";
+import { useHashTab } from "./hooks.js?v=2026.12.1";
+import { Lightbox } from "./lightbox.js?v=2026.12.1";
+import { AnimatePresence } from "./motion.js?v=2026.12.1";
+import { MERCH_ITEMS } from "./data/merch.js?v=2026.12.1";
+import { ALL_TAGS, archiveYears, CURRENT_YEAR, filterByTag, latestFilledYear, toFullYear } from "./lib/archive.js?v=2026.12.1";
 import {
   Button,
   Card,
@@ -17,7 +17,7 @@ import {
   Tabs,
   TagFilter,
   YearSwitch,
-} from "./components.js";
+} from "./components.js?v=2026.12.1";
 
 const TAGS = ["T-shirts", "Hoodies", "Casacos", "Acessórios", "Kits"];
 const ORDER_FORM_URL = "https://forms.gle/nFBugJa9wMMuVDAM6";

@@ -1,6 +1,6 @@
-import { html, useEffect, useState } from "./react.js";
-import { cardVariants, gridVariants, motion, useTilt } from "./motion.js";
-import { ALL_TAGS } from "./lib/archive.js";
+import { html, useEffect, useState } from "./react.js?v=2026.12.1";
+import { cardVariants, gridVariants, motion, useTilt } from "./motion.js?v=2026.12.1";
+import { ALL_TAGS } from "./lib/archive.js?v=2026.12.1";
 
 const cx = (...classes) => classes.filter(Boolean).join(" ");
 

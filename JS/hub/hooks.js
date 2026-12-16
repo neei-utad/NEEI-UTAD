@@ -1,4 +1,4 @@
-import { useEffect, useState } from "./react.js";
+import { useEffect, useState } from "./react.js?v=2026.12.1";
 
 // separador ativo refletido no hash
 export function useHashTab(defaultTab, hashedTab) {

@@ -1,9 +1,9 @@
-import { html, mount, useState } from "./react.js";
-import { listVariants, motion, rowVariants, useTilt } from "./motion.js";
-import { useHashTab } from "./hooks.js";
-import { EVENTS } from "./data/events.js";
-import { countdownLabel, formatEventDate, isUpcoming } from "./lib/dates.js";
-import { ALL_TAGS, archiveYears, filterByTag, latestFilledYear, toFullYear } from "./lib/archive.js";
+import { html, mount, useState } from "./react.js?v=2026.12.1";
+import { listVariants, motion, rowVariants, useTilt } from "./motion.js?v=2026.12.1";
+import { useHashTab } from "./hooks.js?v=2026.12.1";
+import { EVENTS } from "./data/events.js?v=2026.12.1";
+import { countdownLabel, formatEventDate, isUpcoming } from "./lib/dates.js?v=2026.12.1";
+import { ALL_TAGS, archiveYears, filterByTag, latestFilledYear, toFullYear } from "./lib/archive.js?v=2026.12.1";
 import {
   Badge,
   Button,
@@ -19,7 +19,7 @@ import {
   Tabs,
   TagFilter,
   YearSwitch,
-} from "./components.js";
+} from "./components.js?v=2026.12.1";
 
 const TAGS = ["Workshops", "Palestras", "Convívios", "Torneios"];
 const TAB_UPCOMING = "proximos";
