@@ -10,6 +10,7 @@
     <link rel="shortcut icon" href="./assets/images/favicon.ico" />
     <!-- CSS -->
     <link rel="stylesheet" href="./CSS/reset.css">
+    <link rel="stylesheet" href="./CSS/palette.css">
     <link rel="stylesheet" href="./CSS/error.css">
 </head>
 
